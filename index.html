@@ -26,6 +26,7 @@
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
             <a href="#portfolio">Portfolio</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -69,88 +70,365 @@
                 for individuals and businesses.
             </p>
         </section>
+         
 
-        <section id="services" class="section">
-            <h2>Our <span>Services</span></h2>
+<section id="services" class="section">
 
-            <div class="service-grid">
+    <h2>Our <span>Services</span></h2>
 
-                <article class="service-card">
-                    <div class="service-icon">💻</div>
-                    <h3>Website Development</h3>
-                    <p>Modern and responsive websites.</p>
-                </article>
+    <p>Digital Solutions. Intelligent Innovation.</p>
 
-                <article class="service-card">
-                    <div class="service-icon">📱</div>
-                    <h3>App Prototypes</h3>
-                    <p>Creative and interactive app concepts.</p>
-                </article>
+    <div class="service-grid">
 
-                <article class="service-card">
-                    <div class="service-icon">📊</div>
-                    <h3>Data Entry & Excel</h3>
-                    <p>Organized and accurate spreadsheets.</p>
-                </article>
+        <article class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Data & Business Solutions</h3>
+            <p>Data Entry, Excel, Google Sheets,
+            Data Cleaning, Document Formatting
+            and Business Research.</p>
+            <span class="status available">Available</span>
+        </article>
 
-                <article class="service-card">
-                    <div class="service-icon">🎨</div>
-                    <h3>Digital Design</h3>
-                    <p>Creative visual content for brands.</p>
-                </article>
+        <article class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Responsive Websites, Landing Pages,
+            Portfolio Websites and Basic Website Design.</p>
+            <span class="status available">Available</span>
+        </article>
 
-                <article class="service-card">
-                    <div class="service-icon">🔍</div>
-                    <h3>Online Research</h3>
-                    <p>Business information and research.</p>
-                </article>
+        <article class="service-card">
+            <div class="service-icon">🤖</div>
+            <h3>AI & Automation</h3>
+            <p>AI Chatbots, Intelligent Tools,
+            AI Content and Business Automation.</p>
+            <span class="status upcoming">Coming Soon</span>
+        </article>
 
-                <article class="service-card">
-                    <div class="service-icon">📁</div>
-                    <h3>Data Cleaning</h3>
-                    <p>Clean and structured business data.</p>
-                </article>
+        <article class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Creative & Branding</h3>
+            <p>Logo Design, Social Media Posters,
+            Brand Identity and Video Editing.</p>
+            <span class="status upcoming">Coming Soon</span>
+        </article>
 
+        <article class="service-card">
+            <div class="service-icon">📢</div>
+            <h3>Digital Marketing</h3>
+            <p>Social Media Management, Content Planning,
+            SEO and Business Promotion.</p>
+            <span class="status upcoming">Coming Soon</span>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">📈</div>
+            <h3>Financial Technology & Research</h3>
+            <p>Financial Data Analysis, Market Research,
+            Trading Journals and Educational Dashboards.</p>
+            <span class="status upcoming">Coming Soon</span>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">⚙️</div>
+            <h3>Software & Technology</h3>
+            <p>Custom Digital Tools, Personal AI Assistants,
+            Software and Business Management Systems.</p>
+            <span class="status upcoming">Coming Soon</span>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- JEZA V2.0 PRICING -->
+
+<section id="pricing" class="section">
+
+    <h2>Our <span>Pricing</span></h2>
+
+    <p>Professional Services. Affordable Pricing.</p>
+
+    <div class="pricing-controls">
+
+        <div class="currency-switch">
+            <button type="button" id="lkr-btn" class="active">
+                🇱🇰 LKR
+            </button>
+
+            <button type="button" id="usd-btn">
+                🌐 USD
+            </button>
+        </div>
+
+        <label for="service-select">Choose Your Service</label>
+
+        <select id="service-select">
+            <option value="data-entry">Data Entry</option>
+            <option value="excel">Excel & Google Sheets</option>
+            <option value="cleaning">Data Cleaning</option>
+            <option value="research">Business Research</option>
+            <option value="document">Document Formatting</option>
+            <option value="website">Website Design</option>
+        </select>
+
+    </div>
+
+    <div class="pricing-grid">
+
+        <article class="pricing-card">
+
+            <h3>BASIC</h3>
+            <p>Starting from</p>
+
+            <div class="price" id="basic-price">
+                Rs. 750
             </div>
-        </section>
 
-        
+            <ul>
+                <li id="basic-feature">Up to 100 rows</li>
+                <li>Professional Formatting</li>
+                <li>1 Revision</li>
+            </ul>
+
+            <a href="#contact" class="btn primary">
+                Contact Us
+            </a>
+
+        </article>
+
+        <article class="pricing-card featured">
+
+            <h3>STANDARD</h3>
+            <p>Starting from</p>
+
+            <div class="price" id="standard-price">
+                Rs. 2,000
+            </div>
+
+            <ul>
+                <li id="standard-feature">Up to 300 rows</li>
+                <li>Professional Formatting</li>
+                <li>2 Revisions</li>
+            </ul>
+
+            <a href="#contact" class="btn primary">
+                Contact Us
+            </a>
+
+        </article>
+
+        <article class="pricing-card">
+
+            <h3>PREMIUM</h3>
+            <p>Starting from</p>
+
+            <div class="price" id="premium-price">
+                Rs. 3,500
+            </div>
+
+            <ul>
+                <li id="premium-feature">Up to 500 rows</li>
+                <li>Professional Formatting</li>
+                <li>3 Revisions</li>
+            </ul>
+            <a href="#contact" class="btn primary">
+                Contact Us
+            </a>
+
+        </article>
+
+    </div>
+
+    <p class="pricing-note">
+        Final pricing depends on project requirements.
+        Domain and paid hosting costs are not included.
+    </p>
+
+</section>
+<!-- END JEZA PRICING -->
+ <!-- JEZA PREMIUM PORTFOLIO -->
+
 <section id="portfolio" class="section">
 
     <h2>Our <span>Portfolio</span></h2>
 
-    <p>Explore our latest sample projects.</p>
+    <p>
+        Explore our work. Discover our capabilities.
+    </p>
 
     <div class="portfolio-grid">
 
+        <!-- PROJECT 01 -->
+
         <article class="project-card">
-            <div class="service-icon">☕</div>
+
+            <div class="project-cover">
+                ☕
+            </div>
+
+            <span class="project-category">
+                DATA ENTRY
+            </span>
+
             <h3>Cafe Menu Data Entry</h3>
 
+            <p>
+                Professional cafe menu organization,
+                accurate data entry and clean
+                spreadsheet formatting.
+            </p>
+
+            <div class="project-tags">
+                <span>Excel</span>
+                <span>PDF</span>
+                <span>Sample Project</span>
+            </div>
 
             <a href="portfolio/cafe-menu.pdf"
                class="btn primary"
                target="_blank"
                rel="noopener noreferrer">
+
                 View Project ↗
+
             </a>
+
         </article>
 
+        <!-- PROJECT 02 -->
+
         <article class="project-card">
-            <div class="service-icon">📊</div>
+
+            <div class="project-cover">
+                📊
+            </div>
+
+            <span class="project-category">
+                BUSINESS SOLUTIONS
+            </span>
+
             <h3>Customer Data Management</h3>
-           
+
+            <p>
+                Structured customer records,
+                organized business information
+                and professional data management.
+            </p>
+
+            <div class="project-tags">
+                <span>Excel</span>
+                <span>PDF</span>
+                <span>Sample Project</span>
+            </div>
 
             <a href="portfolio/customer-data.pdf"
                class="btn primary"
                target="_blank"
                rel="noopener noreferrer">
+
                 View Project ↗
+
             </a>
+
         </article>
 
     </div>
-</section>       </section>
+
+</section>
+<!-- JEZA PREMIUM PORTFOLIO -->
+
+<section id="portfolio" class="section">
+
+    <h2>Our <span>Portfolio</span></h2>
+
+    <p>
+        Explore our work. Discover our capabilities.
+    </p>
+
+    <div class="portfolio-grid">
+
+        <!-- PROJECT 01 -->
+
+        <article class="project-card">
+
+            <div class="project-cover">
+                ☕
+            </div>
+
+            <span class="project-category">
+                DATA ENTRY
+            </span>
+
+            <h3>Cafe Menu Data Entry</h3>
+
+            <p>
+                Professional cafe menu organization,
+                accurate data entry and clean
+                spreadsheet formatting.
+            </p>
+
+            <div class="project-tags">
+                <span>Excel</span>
+                <span>PDF</span>
+                <span>Sample Project</span>
+            </div>
+
+            <a href="portfolio/cafe-menu.pdf"
+               class="btn primary"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Project ↗
+
+            </a>
+
+        </article>
+
+        <!-- PROJECT 02 -->
+
+        <article class="project-card">
+
+            <div class="project-cover">
+                📊
+            </div>
+
+            <span class="project-category">
+                BUSINESS SOLUTIONS
+            </span>
+
+            <h3>Customer Data Management</h3>
+
+            <p>
+                Structured customer records,
+                organized business information
+                and professional data management.
+            </p>
+
+            <div class="project-tags">
+                <span>Excel</span>
+                <span>PDF</span>
+                <span>Sample Project</span>
+            </div>
+
+            <a href="portfolio/customer-data.pdf"
+               class="btn primary"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Project ↗
+
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+<!-- END JEZA PREMIUM PORTFOLIO -->
+     </section>
 
         <section id="contact" class="section">
             <h2>Let's Build <span>Something.</span></h2>
